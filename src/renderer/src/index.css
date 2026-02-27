@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --color-blue-50: #edf4fc;
+  --color-blue-100: #d4e5f8;
+  --color-blue-200: #a9cbf1;
+  --color-blue-300: #7eb1e9;
+  --color-blue-400: #5396e2;
+  --color-blue-500: #3580d8;
+  --color-blue-600: #2d6dbe;
+  --color-blue-700: #24589a;
+  --color-blue-800: #1b4376;
+  --color-blue-900: #132e52;
+  --color-blue-950: #0b1c33;
+  --font-sans: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.25);
+}
+
+/* Prevent text selection on drag areas */
+[style*="app-region: drag"] {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: transparent;
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+}
